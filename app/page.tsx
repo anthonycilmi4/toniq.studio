@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import WebGLShader from "@/components/ui/web-gl-shader";
 import { LiquidButton } from "@/components/ui/liquid-glass-button";
@@ -26,7 +28,13 @@ export default function Home() {
                 </span>
                 <p className="text-xs text-green-500">Available for New Projects</p>
               </div>
-              <LiquidButton size="xl" className="text-white border border-white/20 rounded-full">
+              <LiquidButton 
+                size="xl" 
+                className="text-white border border-white/20 rounded-full"
+                onClick={() => {
+                  document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
                 Let&apos;s Go
               </LiquidButton>
             </div>
@@ -111,7 +119,7 @@ export default function Home() {
         </section>
 
         {/* CONTACT */}
-        <section className="py-24 px-6 text-center">
+        <section id="contact" className="py-24 px-6 text-center">
           <h2 className="text-white text-3xl font-bold mb-4">Let&apos;s work together</h2>
           <p className="text-white/60 mb-8 max-w-md mx-auto">
             Have a project in mind or just want to say hello? My inbox is always open.
