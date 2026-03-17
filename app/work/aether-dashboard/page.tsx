@@ -99,7 +99,7 @@ export default function AetherDashboard() {
         <section className="px-6 max-w-4xl mx-auto mb-20 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
             { label: "Role", value: "Lead Engineer & Designer" },
-            { label: "Timeline", value: "4 months" },
+            { label: "Timeline", value: "2 days" },
             { label: "Team", value: "Solo project" },
           ].map((item) => (
             <div key={item.label} className="bg-black/50 backdrop-blur-md border border-zinc-800 rounded-xl p-6">

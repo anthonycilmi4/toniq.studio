@@ -96,7 +96,7 @@ export default function LuminaCommerce() {
         <section className="px-6 max-w-4xl mx-auto mb-20 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
             { label: "Role", value: "Full-Stack Developer" },
-            { label: "Timeline", value: "3 months" },
+            { label: "Timeline", value: "2-3 days" },
             { label: "Result", value: "92 Lighthouse score" },
           ].map((item) => (
             <div key={item.label} className="bg-black/50 backdrop-blur-md border border-zinc-800 rounded-xl p-6">
