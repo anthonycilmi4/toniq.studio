@@ -3,7 +3,7 @@
 import Link from "next/link";
 import WebGLShader from "@/components/ui/web-gl-shader";
 import { LiquidButton } from "@/components/ui/liquid-glass-button";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { Github, Linkedin, Instagram } from "lucide-react";
 
 export default function Home() {
   return (
@@ -141,14 +141,14 @@ export default function Home() {
             </a>
           </div>
           <div className="mt-8 flex justify-center gap-6">
-            <a href="#" aria-label="GitHub">
+            <a href="https://github.com/anthonycilmi4" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <Github size={20} className="text-white/60 hover:text-white transition-colors" />
             </a>
-            <a href="#" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/anthony-cilmi-6168492ab/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin size={20} className="text-white/60 hover:text-white transition-colors" />
             </a>
-            <a href="#" aria-label="Twitter">
-              <Twitter size={20} className="text-white/60 hover:text-white transition-colors" />
+            <a href="https://www.instagram.com/toniq.studio" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <Instagram size={20} className="text-white/60 hover:text-white transition-colors" />
             </a>
           </div>
         </section>
